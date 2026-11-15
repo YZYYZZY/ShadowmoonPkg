@@ -1,0 +1,12 @@
+[package]
+name = "shadowmoon-pkg"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "shadowmoon-pkg"
+path = "src/main.rs"
+
+[dependencies]
+shadowmoon-pkgcore = { path = "../../packages/pkgcore" }
+serde_json = "1"
